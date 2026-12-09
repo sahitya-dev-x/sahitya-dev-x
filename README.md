@@ -37,13 +37,6 @@ solutions across **artificial intelligence, software development, blockchain and
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-### 📈 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sahitya-dev-x&show_icons=true&theme=transparent&hide_border=true&title_color=8b5cf6&icon_color=3b82f6&text_color=c9d1d9&ring_color=8b5cf6" alt="sahitya-dev-x stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahitya-dev-x&layout=compact&theme=transparent&hide_border=true&title_color=8b5cf6&text_color=c9d1d9" alt="Top languages" />
-</p>
-
 ### 📫 Contact
 
 <p align="center">
