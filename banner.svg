@@ -9,6 +9,7 @@
       <stop offset="0" stop-color="#3b82f6"/>
       <stop offset="0.5" stop-color="#8b5cf6"/>
       <stop offset="1" stop-color="#6366f1"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.12 0; 0.12 0; -0.12 0" dur="5s" repeatCount="indefinite"/>
     </linearGradient>
     <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
       <stop offset="0" stop-color="#3b82f6" stop-opacity="0.35"/>
@@ -25,14 +26,21 @@
 
   <rect width="1200" height="360" fill="url(#bg)"/>
   <rect width="1200" height="360" fill="url(#grid)"/>
-  <ellipse cx="920" cy="70" rx="360" ry="220" fill="url(#glow1)"/>
-  <ellipse cx="240" cy="320" rx="340" ry="200" fill="url(#glow2)"/>
+  <ellipse cx="920" cy="70" rx="360" ry="220" fill="url(#glow1)">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="240" cy="320" rx="340" ry="200" fill="url(#glow2)">
+    <animate attributeName="opacity" values="0.5;0.95;0.5" dur="7s" begin="-2.5s" repeatCount="indefinite"/>
+  </ellipse>
 
   <!-- geometric accent: prism mark -->
   <g transform="translate(955,105)" opacity="0.9">
     <polygon points="70,0 140,40 140,120 70,160 0,120 0,40" fill="none" stroke="url(#accent)" stroke-width="3"/>
     <polygon points="70,30 112,54 112,102 70,126 28,102 28,54" fill="#8b5cf6" fill-opacity="0.12" stroke="#8b5cf6" stroke-opacity="0.7" stroke-width="2"/>
-    <circle cx="70" cy="78" r="7" fill="#60a5fa"/>
+    <circle cx="70" cy="78" r="7" fill="#60a5fa">
+      <animate attributeName="r" values="7;9.5;7" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#60a5fa;#a78bfa;#60a5fa" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
   <!-- accent bar -->
