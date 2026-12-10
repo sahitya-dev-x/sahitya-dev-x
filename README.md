@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://sahitya-dev-x.github.io/">
-    <img src="https://github.com/sahitya-dev-x.png" alt="Sahitya (Aniruddh)" width="170" height="170" />
+    <img src="https://github.com/sahitya-dev-x.png" alt="Sahitya (Aniruddh)" width="168" height="168" />
   </a>
 </p>
 
@@ -14,74 +14,97 @@
 
 <p align="center">
   <a href="https://sahitya-dev-x.github.io/">
-    <img src="https://img.shields.io/badge/website-sahitya--dev--x.github.io-07080d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+    <img src="https://img.shields.io/badge/website-sahitya--dev--x.github.io-14110c?style=for-the-badge&labelColor=c9a96a&logo=googlechrome&logoColor=c9a96a" alt="sahitya-dev-x.github.io" />
   </a>
-  <img src="https://img.shields.io/badge/projects-9%20completed-8b5cf6?style=for-the-badge" alt="9 completed projects" />
-  <img src="https://img.shields.io/badge/BharatCoin-building%20now-3b82f6?style=for-the-badge&logo=ethereum&logoColor=white" alt="BharatCoin building now" />
+  <img src="https://img.shields.io/badge/9%20projects--14110c?style=for-the-badge&labelColor=c9a96a" alt="9 projects shipped" />
+  <img src="https://img.shields.io/badge/BharatCoin-building%20now-c9a96a?style=for-the-badge&labelColor=c9a96a&logo=ethereum&logoColor=14110c" alt="BharatCoin building now" />
 </p>
 
-<p align="center"><b>"Turning Ideas Into Useful Technology."</b></p>
+<p align="center"><i>“Turning Ideas Into Useful Technology.”</i></p>
 
 ---
 
-### 👋 About me
+### 📜 The Craft
 
-Hi, I'm **Sahitya (Aniruddh)** — I build practical digital solutions across **artificial intelligence,
-software development, blockchain and automation**. My work ships as real, usable products, not demos.
+Hi, I'm **Sahitya (Aniruddh)** — a developer and entrepreneur who builds **practical digital products**
+across artificial intelligence, software, blockchain and automation. I care about work that ships and
+stays useful, not demos that look good once.
 
-- 🚀 **9 completed projects** — all live on [sahitya-dev-x.github.io](https://sahitya-dev-x.github.io/)
-- ⛓️ **Currently building:** [BharatCoin](https://sahitya-dev-x.github.io/projects/bharatcoin.html) — an independent C++20 blockchain (`BHARATCOIN_CHAIN_V2`)
-- 🔭 Always exploring: system design, quant tooling and developer experience
+- 🚀 **Nine completed projects** — every one live on [sahitya-dev-x.github.io](https://sahitya-dev-x.github.io/)
+- ⛓️ **In the forge:** [BharatCoin](https://sahitya-dev-x.github.io/projects/bharatcoin.html) — an independent C++20 blockchain (`BHARATCOIN_CHAIN_V2`)
+- 🔭 On the bench: system design, quant tooling and developer experience
 
-### 🚀 What I'm building now
+### ⚒ The Workshop
 
 <table>
   <tr>
     <td width="50%">
-      <a href="https://sahitya-dev-x.github.io/projects/bharatcoin.html"><b>⛓️ BharatCoin</b></a><br/>
-      <sub><b>IN PROGRESS</b> · C++20 · SHA-256</sub><br/><br/>
-      An independent blockchain with its own native coin — ledger and wallet components,
-      structured transaction processor, and a local network protocol.
+      <b>⛓️ BharatCoin</b> <sub>· in the forge</sub><br/><br/>
+      An independent blockchain with its own native coin — C++20, SHA-256 block hashing,
+      ledger and wallet components, structured transaction processor, local network protocol.<br/>
+      <a href="https://sahitya-dev-x.github.io/projects/bharatcoin.html"><b>Follow the build →</b></a>
     </td>
     <td width="50%">
-      <a href="https://sahitya-dev-x.github.io/"><b>🌐 SAHITYA Portfolio</b></a><br/>
-      <sub><b>LIVE</b> · React + TypeScript</sub><br/><br/>
-      Official portfolio with all 9 projects, bilingual English/हिंदी content,
-      dark/light themes, and a SHA-256 interactive demo.
+      <b>🌐 SAHITYA Portfolio</b> <sub>· live</sub><br/><br/>
+      The official showcase for all nine projects — bilingual English/हिंदी, dark &amp; light themes,
+      and an interactive SHA-256 block-hashing demo.<br/>
+      <a href="https://sahitya-dev-x.github.io/"><b>Visit the site →</b></a>
     </td>
   </tr>
 </table>
 
-### 🛠️ Featured projects
+### 🗂 Selected Works
 
 | Project | What it is |
 | --- | --- |
 | [ELVIA AI](https://sahitya-dev-x.github.io/projects/elvia-ai.html) | AI-oriented software exploring practical, human-focused applications |
-| [FinVedix AI Analyzer](https://sahitya-dev-x.github.io/projects/finvedix-ai-analyzer.html) | Financial analysis project that makes financial information easier to review |
+| [FinVedix AI Analyzer](https://sahitya-dev-x.github.io/projects/finvedix-ai-analyzer.html) | Financial analysis that makes financial information easier to review |
 | [Upstox FNO Scanner](https://sahitya-dev-x.github.io/projects/upstox-fno-scanner.html) | Futures and options scanner for derivatives-market review |
 | [Stock Scanner](https://sahitya-dev-x.github.io/projects/stock-scanner.html) | Stock-market scanning for organizing and reviewing opportunities |
 | [Telegram Code Scanner](https://sahitya-dev-x.github.io/projects/telegram-code-scanner.html) | Python automation that reads Telegram Web in a persistent browser session |
 
-<p align="center"><a href="https://sahitya-dev-x.github.io/#projects"><b>See all 9 projects →</b></a></p>
+<details>
+<summary><b>Complete index — all ten pieces</b></summary>
 
-### 🛠️ Tech stack
+<br/>
+
+| # | Project | Status |
+| --- | --- | --- |
+| 1 | [BharatCoin](https://sahitya-dev-x.github.io/projects/bharatcoin.html) | ⛓️ In progress — C++20 blockchain |
+| 2 | [ELVIA AI](https://sahitya-dev-x.github.io/projects/elvia-ai.html) | ✅ Completed |
+| 3 | [FinVedix AI Analyzer](https://sahitya-dev-x.github.io/projects/finvedix-ai-analyzer.html) | ✅ Completed |
+| 4 | [FinVedix Draw](https://sahitya-dev-x.github.io/projects/finvedix-draw.html) | ✅ Completed — drawing canvas + PNG export |
+| 5 | [Stock Scanner](https://sahitya-dev-x.github.io/projects/stock-scanner.html) | ✅ Completed |
+| 6 | [Upstox FNO Scanner](https://sahitya-dev-x.github.io/projects/upstox-fno-scanner.html) | ✅ Completed |
+| 7 | [Binance CryptoBox](https://sahitya-dev-x.github.io/projects/binance-cryptobox.html) | ✅ Completed — crypto tracking |
+| 8 | [Telegram Code Scanner](https://sahitya-dev-x.github.io/projects/telegram-code-scanner.html) | ✅ Completed |
+| 9 | [SAHITYA Video Automation](https://sahitya-dev-x.github.io/projects/sahitya-video-automation.html) | ✅ Completed |
+| 10 | [Advanced All Type Calculator](https://sahitya-dev-x.github.io/projects/advanced-all-type-calculator.html) | ✅ Completed |
+
+</details>
+
+### 🛠 Instrumentation
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/C%2B%2B--14110c?style=for-the-badge&labelColor=14110c&logo=cplusplus&logoColor=c9a96a" alt="C++" />
+  <img src="https://img.shields.io/badge/Python--14110c?style=for-the-badge&labelColor=14110c&logo=python&logoColor=c9a96a" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript--14110c?style=for-the-badge&labelColor=14110c&logo=javascript&logoColor=c9a96a" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React--14110c?style=for-the-badge&labelColor=14110c&logo=react&logoColor=c9a96a" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript--14110c?style=for-the-badge&labelColor=14110c&logo=typescript&logoColor=c9a96a" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind--14110c?style=for-the-badge&labelColor=14110c&logo=tailwindcss&logoColor=c9a96a" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Git--14110c?style=for-the-badge&labelColor=14110c&logo=git&logoColor=c9a96a" alt="Git" />
 </p>
 
-### 📫 Contact
+### ✉ Correspondence
 
 <p align="center">
-  <a href="mailto:tt02398+sahitya1918@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.instagram.com/sahitya_s.gunx/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://sahitya-dev-x.github.io/"><img src="https://img.shields.io/badge/Website-07080d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="mailto:tt02398+sahitya1918@gmail.com"><img src="https://img.shields.io/badge/Email-14110c?style=for-the-badge&labelColor=c9a96a&logo=gmail&logoColor=c9a96a" alt="Email" /></a>
+  <a href="https://www.instagram.com/sahitya_s.gunx/"><img src="https://img.shields.io/badge/Instagram-14110c?style=for-the-badge&labelColor=c9a96a&logo=instagram&logoColor=c9a96a" alt="Instagram" /></a>
+  <a href="https://github.com/sahitya-dev-x"><img src="https://img.shields.io/badge/GitHub-14110c?style=for-the-badge&labelColor=c9a96a&logo=github&logoColor=c9a96a" alt="GitHub" /></a>
+  <a href="https://sahitya-dev-x.github.io/"><img src="https://img.shields.io/badge/Website-14110c?style=for-the-badge&labelColor=c9a96a&logo=googlechrome&logoColor=c9a96a" alt="Website" /></a>
 </p>
 
-<p align="center">✨ <b>Turning Ideas Into Useful Technology.</b> ✨</p>
+---
+
+<p align="center"><i>“Turning Ideas Into Useful Technology.”</i></p>
+<p align="center"><sub>Hand-drafted profile · no template · sahitya-dev-x</sub></p>
