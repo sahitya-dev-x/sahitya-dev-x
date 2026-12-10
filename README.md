@@ -1,7 +1,7 @@
 <h1 align="center">SAHITYA</h1>
 
 <p align="center">
-  <img src="banner.svg" alt="SAHITYA — Turning Ideas Into Useful Technology" width="100%" />
+  <img src="banner.svg?v=2" alt="SAHITYA — Turning Ideas Into Useful Technology" width="100%" />
 </p>
 
 <p align="center">
@@ -14,9 +14,9 @@
 
 <p align="center">
   <a href="https://sahitya-dev-x.github.io/">
-    <img src="https://img.shields.io/badge/website-sahitya--dev--x.github.io-14110c?style=for-the-badge&labelColor=c9a96a&logo=googlechrome&logoColor=c9a96a" alt="sahitya-dev-x.github.io" />
+    <img src="https://img.shields.io/badge/website-sahitya--dev--x.github.io-14110c?style=for-the-badge&labelColor=c9a96a&logo=googlechrome&logoColor=14110c" alt="sahitya-dev-x.github.io" />
   </a>
-  <img src="https://img.shields.io/badge/9%20projects--14110c?style=for-the-badge&labelColor=c9a96a" alt="9 projects shipped" />
+  <img src="https://img.shields.io/badge/9%20projects--c9a96a?style=for-the-badge&labelColor=c9a96a" alt="9 projects shipped" />
   <img src="https://img.shields.io/badge/BharatCoin-building%20now-c9a96a?style=for-the-badge&labelColor=c9a96a&logo=ethereum&logoColor=14110c" alt="BharatCoin building now" />
 </p>
 
@@ -98,10 +98,10 @@ stays useful, not demos that look good once.
 ### ✉ Correspondence
 
 <p align="center">
-  <a href="mailto:tt02398+sahitya1918@gmail.com"><img src="https://img.shields.io/badge/Email-14110c?style=for-the-badge&labelColor=c9a96a&logo=gmail&logoColor=c9a96a" alt="Email" /></a>
-  <a href="https://www.instagram.com/sahitya_s.gunx/"><img src="https://img.shields.io/badge/Instagram-14110c?style=for-the-badge&labelColor=c9a96a&logo=instagram&logoColor=c9a96a" alt="Instagram" /></a>
-  <a href="https://github.com/sahitya-dev-x"><img src="https://img.shields.io/badge/GitHub-14110c?style=for-the-badge&labelColor=c9a96a&logo=github&logoColor=c9a96a" alt="GitHub" /></a>
-  <a href="https://sahitya-dev-x.github.io/"><img src="https://img.shields.io/badge/Website-14110c?style=for-the-badge&labelColor=c9a96a&logo=googlechrome&logoColor=c9a96a" alt="Website" /></a>
+  <a href="mailto:tt02398+sahitya1918@gmail.com"><img src="https://img.shields.io/badge/Email-c9a96a?style=for-the-badge&labelColor=c9a96a&logo=gmail&logoColor=14110c" alt="Email" /></a>
+  <a href="https://www.instagram.com/sahitya_s.gunx/"><img src="https://img.shields.io/badge/Instagram-c9a96a?style=for-the-badge&labelColor=c9a96a&logo=instagram&logoColor=14110c" alt="Instagram" /></a>
+  <a href="https://github.com/sahitya-dev-x"><img src="https://img.shields.io/badge/GitHub-c9a96a?style=for-the-badge&labelColor=c9a96a&logo=github&logoColor=14110c" alt="GitHub" /></a>
+  <a href="https://sahitya-dev-x.github.io/"><img src="https://img.shields.io/badge/Website-c9a96a?style=for-the-badge&labelColor=c9a96a&logo=googlechrome&logoColor=14110c" alt="Website" /></a>
 </p>
 
 ---
