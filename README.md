@@ -1,4 +1,3 @@
-
 <h1 align="center">SAHITYA</h1>
 
 <p align="center">
@@ -14,18 +13,56 @@
 <h3 align="center">Developer · Entrepreneur · Technology Innovator</h3>
 
 <p align="center">
-  <a href="https://sahitya-dev-x.github.io/">🌐 sahitya-dev-x.github.io</a>
+  <a href="https://sahitya-dev-x.github.io/">
+    <img src="https://img.shields.io/badge/website-sahitya--dev--x.github.io-07080d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <img src="https://img.shields.io/badge/projects-9%20completed-8b5cf6?style=for-the-badge" alt="9 completed projects" />
+  <img src="https://img.shields.io/badge/BharatCoin-building%20now-3b82f6?style=for-the-badge&logo=ethereum&logoColor=white" alt="BharatCoin building now" />
 </p>
+
+<p align="center"><b>"Turning Ideas Into Useful Technology."</b></p>
 
 ---
 
 ### 👋 About me
 
-Hi, I'm **Sahitya (Aniruddh)** — I turn ideas into useful technology. I build practical digital solutions across **artificial intelligence, software development, blockchain and automation**.
+Hi, I'm **Sahitya (Aniruddh)** — I build practical digital solutions across **artificial intelligence,
+software development, blockchain and automation**. My work ships as real, usable products, not demos.
 
-- 🚀 **9 completed projects** — AI, FinTech, automation and developer tools — all live on [my website](https://sahitya-dev-x.github.io/)
+- 🚀 **9 completed projects** — all live on [sahitya-dev-x.github.io](https://sahitya-dev-x.github.io/)
 - ⛓️ **Currently building:** [BharatCoin](https://sahitya-dev-x.github.io/projects/bharatcoin.html) — an independent C++20 blockchain (`BHARATCOIN_CHAIN_V2`)
 - 🔭 Always exploring: system design, quant tooling and developer experience
+
+### 🚀 What I'm building now
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://sahitya-dev-x.github.io/projects/bharatcoin.html"><b>⛓️ BharatCoin</b></a><br/>
+      <sub><b>IN PROGRESS</b> · C++20 · SHA-256</sub><br/><br/>
+      An independent blockchain with its own native coin — ledger and wallet components,
+      structured transaction processor, and a local network protocol.
+    </td>
+    <td width="50%">
+      <a href="https://sahitya-dev-x.github.io/"><b>🌐 SAHITYA Portfolio</b></a><br/>
+      <sub><b>LIVE</b> · React + TypeScript</sub><br/><br/>
+      Official portfolio with all 9 projects, bilingual English/हिंदी content,
+      dark/light themes, and a SHA-256 interactive demo.
+    </td>
+  </tr>
+</table>
+
+### 🛠️ Featured projects
+
+| Project | What it is |
+| --- | --- |
+| [ELVIA AI](https://sahitya-dev-x.github.io/projects/elvia-ai.html) | AI-oriented software exploring practical, human-focused applications |
+| [FinVedix AI Analyzer](https://sahitya-dev-x.github.io/projects/finvedix-ai-analyzer.html) | Financial analysis project that makes financial information easier to review |
+| [Upstox FNO Scanner](https://sahitya-dev-x.github.io/projects/upstox-fno-scanner.html) | Futures and options scanner for derivatives-market review |
+| [Stock Scanner](https://sahitya-dev-x.github.io/projects/stock-scanner.html) | Stock-market scanning for organizing and reviewing opportunities |
+| [Telegram Code Scanner](https://sahitya-dev-x.github.io/projects/telegram-code-scanner.html) | Python automation that reads Telegram Web in a persistent browser session |
+
+<p align="center"><a href="https://sahitya-dev-x.github.io/#projects"><b>See all 9 projects →</b></a></p>
 
 ### 🛠️ Tech stack
 
